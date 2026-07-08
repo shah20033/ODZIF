@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamolon Osh — Fikringiz uchun rahmat</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top, rgba(255, 204, 103, 0.25), transparent 35%),
+        linear-gradient(135deg, #100804, #2b1607, #070504);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      color: #fff;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 440px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 210, 122, 0.35);
+      border-radius: 34px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(18px);
+    }
+
+    .main-logo {
+      width: 150px;
+      margin: 0 auto 18px;
+      display: block;
+      border-radius: 22px;
+      filter: drop-shadow(0 10px 25px rgba(255, 210, 122, 0.28));
+    }
+
+    .brand-name {
+      font-size: 32px;
+      font-weight: 900;
+      color: #ffd27a;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .gold-line {
+      width: 95px;
+      height: 4px;
+      border-radius: 100px;
+      background: linear-gradient(90deg, transparent, #ffd27a, transparent);
+      margin: 14px auto 20px;
+    }
+
+    .text {
+      color: #ead8bd;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .buttons {
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      text-decoration: none;
+      color: white;
+      border-radius: 22px;
+      padding: 18px 16px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px) scale(1.02);
+      background: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      font-weight: 900;
+    }
+
+    .info {
+      text-align: left;
+    }
+
+    .info h3 {
+      font-size: 19px;
+      margin-bottom: 4px;
+    }
+
+    .info p {
+      font-size: 13px;
+      color: #e8d6bc;
+    }
+
+    .google .icon {
+      background: #ffffff;
+      color: #4285f4;
+    }
+
+    .yandex .icon {
+      background: #ff1f1f;
+      color: white;
+    }
+
+    .tripadvisor .icon {
+      background: #34e0a1;
+      color: #111;
+    }
+
+    .instagram .icon {
+      background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+      color: white;
+    }
+
+    .footer {
+      margin-top: 34px;
+      text-align: center;
+    }
+
+    .footer img {
+      width: 58px;
+      border-radius: 12px;
+      opacity: 0.9;
+      margin-bottom: 9px;
+    }
+
+    .footer-title {
+      color: #ffd27a;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .footer-copy {
+      color: #bda27b;
+      font-size: 11px;
+    }
+
+    @media (max-width: 480px) {
+      .wrapper {
+        border-radius: 28px;
+        padding: 24px 17px;
+      }
+
+      .main-logo {
+        width: 135px;
+      }
+
+      .brand-name {
+        font-size: 28px;
+      }
+
+      .subtitle {
+        font-size: 18px;
+      }
+
+      .card {
+        padding: 16px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <img class="main-logo" src="kamolon-logo.png" alt="Kamolon Osh Logo" />
+
+    <div class="brand-name">Kamolon Osh</div>
+
+    <div class="subtitle">Fikringiz uchun rahmat!</div>
+
+    <div class="gold-line"></div>
+
+    <p class="text">
+      Sizning fikringiz biz uchun juda muhim.
+      Quyidagi platformalardan birini tanlab,
+      Kamolon Osh haqida izoh qoldiring.
+    </p>
+
+    <div class="buttons">
+
+      <a class="card google"
+         href="https://www.google.com/search?q=Kamolon+Osh+Labzak&stick=H4sIAAAAAAAA_-NgU1I1qDC2SEy1SDIzMUlOMjRKNje2MqhINEy2MDBKMrNITUlOSU5MWcQq5J2Ym5-Tn6fgX5yh4JOYVJWYDQDEc6AtPgAAAA&hl=ru&mat=CXV7pO_xUL1NElcBYJahaVDpylFUA2AvJWyqzgFZS3yjP-7PmAvvrrQI85Y9qsBXv3vquFNZNhifP6YxcGT4JqUMdxTKsv3d5PKR_OGQLprHrKr7F2lJtKvEq7Kb8HZc0WAaCAcGP3hCwbHa&authuser=0"
+         target="_blank">
+        <div class="icon">G</div>
+        <div class="info">
+          <h3>Google</h3>
+          <p>Google’da otziv qoldirish</p>
+        </div>
+      </a>
+
+      <a class="card yandex"
+         href="https://yandex.uz/sprav/13346103735/p/edit/reviews/"
+         target="_blank">
+        <div class="icon">Я</div>
+        <div class="info">
+          <h3>Yandex</h3>
+          <p>Yandex’da fikr bildirish</p>
+        </div>
+      </a>
+
+      <a class="card tripadvisor"
+         href="https://www.tripadvisor.ru/reviews?locationId=13007777&screen=allreviews"
+         target="_blank">
+        <div class="icon">T</div>
+        <div class="info">
+          <h3>Tripadvisor</h3>
+          <p>Sayyohlar uchun izoh qoldirish</p>
+        </div>
+      </a>
+
+      <a class="card instagram"
+         href="https://www.instagram.com/kamolonosh/reels/"
+         target="_blank">
+        <div class="icon">I</div>
+        <div class="info">
+          <h3>Instagram</h3>
+          <p>Bizni Instagram’da kuzatish</p>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="footer">
+      <img src="kamolon-logo.png" alt="Kamolon Osh" />
+
+      <div class="footer-title">
+        Kamolon Osh birlashtiradi
+      </div>
+
+      <div class="footer-copy">
+        © 2026 Kamolon Osh
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
